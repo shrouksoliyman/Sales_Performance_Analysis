@@ -21,10 +21,7 @@ Transform raw sales data into a clear, visual story that helps stakeholders trac
 - **6 KPI Cards** for quick executive overview  
 - **Dynamic Filters**: Category, Sub-Category, Month, Payment Method  
 - **Multi-Chart View**: Bar, Line, Donut, and Table visuals  
-- **Custom Theme**: Consistent color palette for professional look  
-- **Clean Layout**: Boxed visuals + Fit to Page for portfolio screenshots
 
----
 
 ### 📸 Dashboard Preview
 ![Dashboard Preview](Dashboard_Screenshot.png)
